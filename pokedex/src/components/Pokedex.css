@@ -1,0 +1,61 @@
+.pokedex-box {
+  max-width: 420px;
+  background: #171b24;
+  border: 1px solid #2b3140;
+  border-radius: 8px;
+  padding: 24px;
+  color: #e9edf5;
+}
+
+.pokemon-img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+}
+
+.form-label {
+  color: #d7dce8;
+}
+
+.form-control {
+  background: #0f1219;
+  border-color: #343b4d;
+  color: #f4f6fb;
+}
+
+.form-control:focus {
+  background: #0f1219;
+  border-color: #6ea8fe;
+  box-shadow: 0 0 0 4px rgba(13, 110, 253, 0.2);
+  color: #f4f6fb;
+}
+
+.form-control::placeholder {
+  color: #7e8798;
+}
+
+.btn-primary {
+  background: #375a9e;
+  border-color: #375a9e;
+}
+
+.btn-primary:hover {
+  background: #456bb8;
+  border-color: #456bb8;
+}
+
+.card {
+  background: #11151f;
+  border-color: #2b3140;
+  color: #e9edf5;
+}
+
+.alert-danger {
+  background: #3a171d;
+  border-color: #6c2733;
+  color: #ffd7dd;
+}
+
+.text-secondary {
+  color: #a8b0c0 !important;
+}
